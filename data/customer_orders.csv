@@ -1,0 +1,12 @@
+order_id,customer_id,order_date,region,amount,quantity,status
+1,C001,2026-06-01,East,125.50,2,shipped
+2,C002,2026-06-01,West,98.00,1,shipped
+3,C003,2026-06-02,South,143.90,3,processing
+4,C004,2026-06-02,North,,1,shipped
+5,C005,2026-06-03,East,10000.00,2,shipped
+6,C006,2026-06-03,West,87.30,0,cancelled
+7,C007,2026-06-04,South,-12.00,1,shipped
+8,C008,2026-06-04,North,119.45,2,unknown
+9,C009,2026-06-05,East,131.00,2,processing
+10,C010,2026-06-05,West,94.10,1,shipped
+

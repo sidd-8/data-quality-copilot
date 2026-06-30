@@ -1,0 +1,76 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Virtual environments and local Python installs
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Project-generated local data
+.storage/
+storage/
+uploads/
+corrected/
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+
+# Build and packaging artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.whl
+*.tar.gz
+
+# Streamlit and notebooks
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node/front-end artifacts, if the dashboard grows later
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
